@@ -1,0 +1,2 @@
+# amdmain
+amd
